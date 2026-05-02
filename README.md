@@ -9,7 +9,7 @@
 ### Attax — Striker
 4WD striker built to push, strike, and score. Aggressive forward drive, sharp turns, full Bluetooth control. It doesn't defend. It scores.
 
-### Defax Attax — Defender
+### Defax — Defender
 4WD defender built to block, hold ground, and protect the goal. Same hardware, pure defensive purpose. Fast enough to reposition, strong enough to hold the line.
 
 ---
